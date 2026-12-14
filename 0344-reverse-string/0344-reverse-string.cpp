@@ -1,7 +1,12 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        reverse(s.rbegin(),s.rend());
+        int n = s.size();
+        int l = 0;
+        int r  = n-1;
+        while(l<r){
+            swap(s[l++],s[r--]);
+        }
         
     }
 };
