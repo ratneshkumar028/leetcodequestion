@@ -126,6 +126,7 @@
 | [0032-longest-valid-parentheses](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0058-length-of-last-word) |
 | [0091-decode-ways](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0091-decode-ways) |
+| [0125-valid-palindrome](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0125-valid-palindrome) |
 | [0132-palindrome-partitioning-ii](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0139-word-break) |
 | [0171-excel-sheet-column-number](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0171-excel-sheet-column-number) |
@@ -485,6 +486,7 @@
 | [0005-longest-palindromic-substring](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0148-sort-list) |
 | [0344-reverse-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0345-reverse-vowels-of-a-string) |
