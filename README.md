@@ -94,6 +94,7 @@
 | [0133-clone-graph](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0205-isomorphic-strings) |
+| [0387-first-unique-character-in-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0560-subarray-sum-equals-k) |
 | [0953-verifying-an-alien-dictionary](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0953-verifying-an-alien-dictionary) |
@@ -135,6 +136,7 @@
 | [0316-remove-duplicate-letters](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0394-decode-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0451-sort-characters-by-frequency) |
@@ -572,6 +574,7 @@
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0451-sort-characters-by-frequency) |
 | [1267-count-servers-that-communicate](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1267-count-servers-that-communicate) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -709,4 +712,8 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0451-sort-characters-by-frequency) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
