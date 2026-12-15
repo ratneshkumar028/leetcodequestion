@@ -142,6 +142,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0451-sort-characters-by-frequency) |
 | [0647-palindromic-substrings](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0678-valid-parenthesis-string) |
+| [0686-repeated-string-match](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0686-repeated-string-match) |
 | [0940-distinct-subsequences-ii](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0940-distinct-subsequences-ii) |
 | [0953-verifying-an-alien-dictionary](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0953-verifying-an-alien-dictionary) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -716,4 +717,20 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0387-first-unique-character-in-a-string) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0686-repeated-string-match) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
