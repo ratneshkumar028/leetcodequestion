@@ -61,6 +61,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2747-count-zero-request-servers](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2747-count-zero-request-servers) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -377,6 +378,7 @@
 | [0875-koko-eating-bananas](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3312-sorted-gcd-pair-queries) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -475,6 +477,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2747-count-zero-request-servers) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -497,6 +500,7 @@
 | [0647-palindromic-substrings](https://github.com/ratneshkumar028/leetcodequestion/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ratneshkumar028/leetcodequestion/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ratneshkumar028/leetcodequestion/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ratneshkumar028/leetcodequestion/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
